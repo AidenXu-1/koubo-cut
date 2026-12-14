@@ -1,0 +1,13 @@
+node_modules
+out
+_work/seg_*
+public/aroll_*
+public/bgm
+public/person_*.webm
+_work/houzun.ttf
+_work/proxy_*
+_work/*.wav
+_work/matte/*.gray
+_work/*.log
+_work/matte/*.log
+_work/matte/.busy_*

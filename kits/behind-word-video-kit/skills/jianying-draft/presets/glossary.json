@@ -1,0 +1,5 @@
+{
+ "_说明": "默认术语表：jy_tighten 每次都套，spec 里的 glossary 同名时覆盖这里。按分词匹配、不区分大小写、只改显示。",
+ "capcut": "CapCut",
+ "comfyui": "ComfyUI"
+}

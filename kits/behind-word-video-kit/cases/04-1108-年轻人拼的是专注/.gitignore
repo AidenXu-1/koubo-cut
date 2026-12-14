@@ -1,0 +1,12 @@
+node_modules
+out
+public/aroll_*.mp4
+public/person_*.webm
+public/bgm
+_work/proxy_*
+_work/*.log
+_work/matte/.busy_*
+_work/*.wav
+_work/cover/__pycache__/
+_work/cover/f*.png
+_work/cover/m*.png

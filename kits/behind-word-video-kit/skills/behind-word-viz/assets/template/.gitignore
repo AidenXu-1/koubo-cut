@@ -1,0 +1,9 @@
+node_modules
+out
+public/aroll_*.mp4
+public/person_*.webm
+public/bgm
+_work/proxy_*
+_work/*.log
+_work/matte/.busy_*
+_work/*.wav

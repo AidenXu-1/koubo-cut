@@ -1,0 +1,10 @@
+node_modules
+dist
+out
+.DS_Store
+.env
+public/aroll.mp4
+.shots_raw
+_work/qa_public
+.pack_assets
+_work/qa
