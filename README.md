@@ -33,19 +33,21 @@
 ---
 config:
   flowchart:
-    rankSpacing: 14
-    padding: 6
+    rankSpacing: 24
+    padding: 11
+    wrappingWidth: 300
 ---
 flowchart TD
-    A["发视频，选片段和开头"] --> B["选剪法"]
-    B --> C["看粗剪，检查内容和字幕"]
-    C --> D["选包装风格"]
-    D --> E["看精剪，满意再导出"]
-    classDef choice stroke:#3185de,stroke-width:2px
-    class B,D choice
+    A("<b>挑要剪的内容</b><br/>你发视频，Codex 列选题和开头<br/>你挑想剪的几条")
+    B("<b>看粗剪</b><br/>Codex 剪出初版给你看<br/>你检查内容、节奏和字幕")
+    C("<b>看精剪</b><br/>Codex 按你选的风格做包装<br/>你满意了，再让它导出 MP4")
+    A -->|内容定了，选剪法| B
+    B -->|粗剪满意了，选包装| C
+    classDef phase fill:#3b82f61a,stroke:#4c81ab,stroke-width:1px
+    class A,B,C phase
 ```
 
-粗剪里有想留的话被剪掉了，或者字幕打错了，直接告诉 Codex。你在剪映里改完，保存好，再让 Codex 接着剪。
+哪段要改，直接告诉 Codex。自己改了剪映草稿，保存后再让它接着剪。
 
 ## 两种剪法，两种包装
 
