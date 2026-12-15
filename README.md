@@ -1,36 +1,31 @@
-<h1 align="center">Koubo Cut</h1>
+# Koubo Cut
 
-<p align="center">
-  <strong>把口播、直播和访谈剪成中英双语短片</strong><br>
-  AI 列选题和开头，你选要剪的内容。
-</p>
+把口播、直播回放或访谈发给 Codex。Koubo Cut 会把能剪的片段列出来，告诉你每条从哪句话开头。你挑完，再选剪法。
 
-<p align="center">
-  <a href="https://github.com/AidenXu-1/koubo-cut/releases/latest/download/koubo-cut.zip"><strong>下载 Skill</strong></a> ·
-  <a href="#快速开始">快速开始</a> ·
-  <a href="#剪辑流程">剪辑流程</a>
-</p>
+**macOS + Codex** · 默认竖屏 9∶16 · 成片带中英双语字幕
 
-<p align="center"><sub>macOS · Codex Skill · 默认 9∶16 竖屏</sub></p>
+[**下载安装包**](https://github.com/AidenXu-1/koubo-cut/releases/latest/download/koubo-cut.zip) · [快速开始](#快速开始) · [看示例工程](kits/behind-word-video-kit/cases/README.md)
 
-## 剪法和包装怎么选
+## 快速开始
 
-### 先选剪法
+1. 解压 `koubo-cut.zip`。在访达按 `⌘⇧G`，输入 `~/.codex/skills/`，把整个 `koubo-cut` 文件夹放进去。
+2. 重启 Codex，新开一个对话，附上视频。说一下是专门录的口播，还是直播、访谈一类的素材。有稿子可以一起发。
 
-| 剪映草稿仿写 | Remotion 包装 |
-| --- | --- |
-| 在剪映里自己改片段和字幕 | 让 AI 调整画面和动效 |
-| **可编辑草稿 + 高清 MP4** | **高清 MP4** |
+```text
+用 $koubo-cut 看一遍这场直播。帮我找出能单独剪成短片的几段，
+把每条的开头原话和时间点写出来。等我选好再剪。
+```
 
-### 粗剪确认后，再选包装
+<details>
+<summary>第一次用要装什么</summary>
 
-两种剪法都支持以下包装。
+- 通用工具是 Python 3.10 或更新版、FFmpeg、Git 和 Apple 命令行工具。第一次用要联网下载语音转写模型。
+- 片头手写字用 `Cherolina.otf`。用 Mac 的「字体册」安装后，确认文件在 `~/Library/Fonts/Cherolina.otf`。
+- 剪映用 Mac 版剪映专业版。选 Remotion 要装 Node.js 18 或更新版和 pnpm 10。
 
-| 简单口播包装 | 高级口播包装 |
-| --- | --- |
-| 关键词随口播从人物身后露出 | 人物留在圆窗，图解随讲述展开 |
+[环境准备和排查方法](kits/behind-word-video-kit/README.md)
 
-[查看两种包装的教学案例](kits/behind-word-video-kit/cases/README.md)
+</details>
 
 ## 剪辑流程
 
@@ -42,30 +37,30 @@ config:
     padding: 6
 ---
 flowchart TD
-    A["发视频，挑选题和开头"] --> B["选剪辑方式"]
-    B --> C["看粗剪，确认内容和字幕"]
+    A["发视频，选片段和开头"] --> B["选剪法"]
+    B --> C["看粗剪，检查内容和字幕"]
     C --> D["选包装风格"]
-    D --> E["看精剪，满意后导出"]
+    D --> E["看精剪，满意再导出"]
     classDef choice stroke:#3185de,stroke-width:2px
     class B,D choice
 ```
 
-## 快速开始
+粗剪里有想留的话被剪掉了，或者字幕打错了，直接告诉 Codex。你在剪映里改完，保存好，再让 Codex 接着剪。
 
-1. 解压本页下载的 `koubo-cut.zip`，将整个 `koubo-cut` 文件夹放进 `~/.codex/skills/`。
-2. 重启 Codex，发一条或多条视频，说明是规划口播还是现场记录。有文案或大纲可以一起发。
+## 两种剪法，两种包装
 
-```text
-用 $koubo-cut 看完这场直播，列出选题和开头原话，等我选好再剪。
-```
+两种剪法都出高清 MP4。用剪映还会拿到草稿，可以打开接着改。
 
-<details>
-<summary>首次运行要准备什么？</summary>
+| 剪法 | 怎么改 |
+| --- | --- |
+| **剪映草稿仿写** | 在剪映里自己挪片段、改字幕 |
+| **Remotion 包装** | 看预览，告诉 Codex 哪段动画或画面要改 |
 
-- 共用环境需要 Python 3.10 或更高版本、FFmpeg（含 ffprobe）、Git 和 Apple 命令行工具。首次准备需要联网下载转写模型。
-- 用「字体册」安装片头用的手写字体，确认文件位于 `~/Library/Fonts/Cherolina.otf`。
-- 剪映需要 Mac 版剪映专业版。Remotion 需要 Node.js 18 或更高版本和 pnpm 10。
+粗剪满意了，再选包装。剪映和 Remotion 都能做下面两种。
 
-</details>
+| 包装 | 画面长什么样 |
+| --- | --- |
+| **简单口播包装** | 说到重点时，几个字会从人物身后露出来 |
+| **高级口播包装** | 人物留在小圆窗里，旁边的图跟着讲解一步步展开 |
 
-[使用手册](kits/behind-word-video-kit/README.md) · [问题反馈](https://github.com/AidenXu-1/koubo-cut/issues)
+[使用手册](kits/behind-word-video-kit/README.md) · [版本记录](https://github.com/AidenXu-1/koubo-cut/releases) · [报告问题](https://github.com/AidenXu-1/koubo-cut/issues)
