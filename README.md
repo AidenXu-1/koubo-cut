@@ -38,25 +38,14 @@
 
 ## 剪辑流程
 
-```mermaid
----
-config:
-  flowchart:
-    diagramPadding: 4
-    rankSpacing: 20
-    padding: 8
----
-flowchart LR
-    A("<b>挑内容</b><br/><b>是什么素材？</b><br/>录好的口播／现场<br/><b>剪哪几条？</b><br/>全选／选几条<br/>重找／补漏")
-    B("<b>看粗剪</b><br/><b>用什么剪？</b><br/>剪映／Remotion<br/><b>粗剪可以过吗？</b><br/>看内容和字幕<br/>通过／再改")
-    C("<b>看精剪</b><br/><b>用哪种包装？</b><br/>简单／高级<br/><b>这版能导出吗？</b><br/>看画面和声音<br/>导出／再改")
-    A --> B --> C
-    classDef phase fill:#3b82f61a,stroke:#4c81ab,stroke-width:1px
-    class A,B,C phase
-```
+<a href="docs/workflow.png">
+  <picture>
+    <source media="(max-width: 640px)" srcset="docs/workflow-mobile.png">
+    <img src="docs/workflow.png" width="1060" alt="三步剪辑流程。先选素材类型。规划好的口播视频尽量附文案、脚本或框架，没稿也能剪。未规划好的口播视频包括直播聊天、线下演讲。再选剪哪些、用剪映还是 Remotion，粗剪通过才选简单或高级包装，精剪确认后导出 MP4。">
+  </picture>
+</a>
 
-- 现场素材包括直播、访谈和线下记录。提前录好的口播有稿就一起发。
-- 粗剪通过才选包装。要重找片段，可以给个关键词或时间点。自己改了剪映草稿，保存后再接着剪。
+[查看文字版剪辑流程](SKILL.md)
 
 ## 两种剪法，两种包装
 
